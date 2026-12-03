@@ -54,5 +54,7 @@
     "[json]": {
         "editor.defaultFormatter": "vscode.json-language-features"
     },
-    "diffEditor.maxComputationTime": 0
+    "diffEditor.maxComputationTime": 0,
+    "explorer.confirmPasteNative": false,
+    "antigravity.enableInlineDiff": false
 }
